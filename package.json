@@ -1,0 +1,14 @@
+{
+  "name": "mint-bot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "grammy": "^1.30.0",
+    "tsx": "^4.19.0",
+    "viem": "^2.21.0"
+  }
+}
